@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Administrator sign in | STAR TRADE</title>
+    <style>
+      :root { font-family: Arial, sans-serif; color: #111827; background: #f3f4f6; }
+      * { box-sizing: border-box; }
+      body { min-height: 100vh; margin: 0; padding: 24px 16px; display: grid; place-items: center; }
+      main { width: min(100%, 420px); padding: 26px; border: 1px solid #e5e7eb; border-radius: 10px; background: #fff; box-shadow: 0 8px 24px rgba(17, 24, 39, .06); }
+      h1 { margin: 0 0 8px; color: #0f172a; font-size: 25px; }
+      p { color: #6b7280; line-height: 1.5; }
+      label { display: block; margin: 14px 0 6px; font-size: 14px; font-weight: 700; }
+      input { width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid #d1d5db; border-radius: 6px; font: inherit; }
+      button { width: 100%; min-height: 44px; margin-top: 18px; border: 0; border-radius: 6px; background: #0f172a; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+      button:disabled { opacity: .65; cursor: wait; }
+      #message { min-height: 20px; margin-bottom: 0; font-size: 14px; }
+      #message.error { color: #991b1b; }
+      a { color: #0f172a; font-weight: 700; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Administrator sign in</h1>
+      <p>This separate sign-in is for managing approved accounts and orders.</p>
+      <form id="admin-login-form">
+        <label for="admin-email">Administrator email</label>
+        <input id="admin-email" name="email" type="email" autocomplete="username" maxlength="254" required />
+        <label for="admin-password">Password</label>
+        <input id="admin-password" name="password" type="password" autocomplete="current-password" maxlength="128" required />
+        <button type="submit">Sign in as administrator</button>
+        <p id="message" role="status" aria-live="polite"></p>
+      </form>
+      <a href="/login.html">Regular account sign in</a>
+    </main>
+    <script>
+      const form = document.getElementById('admin-login-form');
+      const message = document.getElementById('message');
+      const button = form.querySelector('button');
+
+      function getSafeNextPath() {
+        const next = new URLSearchParams(window.location.search).get('next');
+        if (!next || !next.startsWith('/') || next.startsWith('//') || next.includes('\\')) {
+          return '/admin';
+        }
+        return next;
+      }
+
+      form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        button.disabled = true;
+        message.textContent = '';
+        message.classList.remove('error');
+
+        try {
+          const response = await fetch('/api/auth/admin/login', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(Object.fromEntries(new FormData(form)))
+          });
+          const result = await response.json().catch(() => ({}));
+          if (!response.ok) throw new Error(result.error || 'Unable to sign in.');
+          window.location.assign(getSafeNextPath());
+        } catch (error) {
+          message.textContent = error.message || 'Unable to sign in.';
+          message.classList.add('error');
+          button.disabled = false;
+        }
+      });
+    </script>
+  </body>
+</html>

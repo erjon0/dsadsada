@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orders | STAR TRADE</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="orders">
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="topbar">
+          <div class="header-container">
+            <div class="brand-box">
+              <a href="index.html" class="logo">STAR TRADE</a>
+            </div>
+
+            <div class="search-wrap" aria-label="Search products">
+              <select class="search-category" aria-label="Select category">
+                <option>All</option>
+                <option>Power Tools</option>
+                <option>Hand Tools</option>
+                <option>Safety Gear</option>
+              </select>
+              <input class="search-input" type="search" placeholder="Search tools..." aria-label="Search" />
+              <button class="search-btn" type="button">Search</button>
+            </div>
+
+            <div class="location-box">
+              <span class="location-pin">📍</span>
+              <div class="location-text">
+                <strong>Deliver to</strong>
+                <span>Fushë Kosovë</span>
+              </div>
+            </div>
+
+            <div class="utility-boxes">
+              <a class="account-box" href="contact.html">
+                <div>
+                  <strong>Hello, sign in</strong>
+                  <span>Account &amp; Lists</span>
+                </div>
+              </a>
+
+              <a class="order-box" href="orders.html">
+                <div>
+                  <strong>Returns</strong>
+                  <span>&amp; Orders</span>
+                </div>
+              </a>
+
+              <a class="cart-box" href="cart.html" aria-label="shopping cart">
+                <span>🛒</span>
+                <span class="cart-count">0</span>
+                <span class="cart-label">Cart</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <nav class="subnav" aria-label="Main navigation">
+          <div class="subnav-inner">
+            <a class="subnav-link" href="index.html">All Departments</a>
+            <a class="subnav-link" href="power-tools.html">Power Tools</a>
+            <a class="subnav-link" href="hand-tools.html">Hand Tools</a>
+            <a class="subnav-link" href="safety.html">Safety Gear</a>
+            <a class="subnav-link" href="epica-star.html">EPICA STAR</a>
+            <a class="subnav-link" href="contact.html">Contact</a>
+          </div>
+        </nav>
+      </header>
+
+      <main class="orders-page">
+        <div class="page-header">
+          <h1>Orders</h1>
+          <a href="index.html">Back to shopping</a>
+        </div>
+
+        <section class="orders-container" id="orders-container"></section>
+      </main>
+    </div>
+
+    <a class="whatsapp-float" href="#" aria-label="WhatsApp contact">💬</a>
+    <script src="auth-ui.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

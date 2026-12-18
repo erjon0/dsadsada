@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STAR TRADE</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="topbar">
+          <div class="header-container">
+            <div class="brand-box">
+              <div class="logo">STAR TRADE</div>
+            </div>
+
+            <div class="search-wrap" aria-label="Search products">
+              <select class="search-category" aria-label="Select category">
+                <option>All</option>
+                <option>Power Tools</option>
+                <option>Hand Tools</option>
+                <option>Safety Gear</option>
+              </select>
+              <input
+                class="search-input"
+                type="search"
+                placeholder="Search tools, drills, batteries, accessories..."
+                aria-label="Search"
+              />
+              <button class="search-btn" type="button">Search</button>
+            </div>
+
+            <div class="location-box">
+              <span class="location-pin">📍</span>
+              <div class="location-text">
+                <strong>Deliver to</strong>
+                <span>Fushë Kosovë</span>
+              </div>
+            </div>
+
+            <div class="utility-boxes">
+              <div class="account-box">
+                <div>
+                  <strong>Hello, sign in</strong>
+                  <span>Account &amp; Lists</span>
+                </div>
+              </div>
+
+              <a class="order-box" href="orders.html">
+                <div>
+                  <strong>Returns</strong>
+                  <span>&amp; Orders</span>
+                </div>
+              </a>
+
+              <a class="cart-box" href="cart.html" aria-label="shopping cart">
+                <span>🛒</span>
+                <span class="cart-count">0</span>
+                <span class="cart-label">Cart</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <nav class="subnav" aria-label="Main navigation">
+          <div class="subnav-inner">
+            <a class="subnav-link" href="index.html">All Departments</a>
+            <a class="subnav-link" href="power-tools.html">Power Tools</a>
+            <a class="subnav-link" href="hand-tools.html">Hand Tools</a>
+            <a class="subnav-link" href="safety.html">Safety Gear</a>
+            <a class="subnav-link" href="epica-star.html">EPICA STAR</a>
+            <a class="subnav-link" href="contact.html">Contact</a>
+          </div>
+        </nav>
+      </header>
+
+      <main class="main-shell">
+        <aside class="sidebar" aria-label="Filters sidebar">
+          <h3>Filters</h3>
+
+          <div class="filter-group">
+            <h4>Categories</h4>
+            <ul class="filter-list">
+              <li><input type="checkbox" /> Power Tools</li>
+              <li><input type="checkbox" /> Hand Tools</li>
+              <li><input type="checkbox" /> Outdoor Equipment</li>
+              <li><input type="checkbox" /> Safety Gear</li>
+              <li><input type="checkbox" /> Cutting Tools</li>
+              <li><input type="checkbox" /> Workshop Accessories</li>
+              <li><input type="checkbox" /> Fasteners &amp; Fixings</li>
+              <li><input type="checkbox" /> Measuring Tools</li>
+              <li><input type="checkbox" /> Storage &amp; Organizers</li>
+            </ul>
+          </div>
+
+          <div class="filter-group">
+            <h4>Brands</h4>
+            <ul class="filter-list">
+              <li><input type="checkbox" /> Bosch</li>
+              <li><input type="checkbox" /> Makita</li>
+              <li><input type="checkbox" /> DeWALT</li>
+              <li><input type="checkbox" /> StarTrade Pro</li>
+            </ul>
+          </div>
+
+          <div class="filter-group">
+            <h4>Price</h4>
+            <ul class="filter-list">
+              <li><input type="checkbox" /> Under €50</li>
+              <li><input type="checkbox" /> €50 - €150</li>
+              <li><input type="checkbox" /> €150 - €300</li>
+              <li><input type="checkbox" /> €300+</li>
+            </ul>
+          </div>
+        </aside>
+
+        <section class="product-area" aria-label="Products list">
+          <div class="hero-banner">
+            <div class="hero-content">
+              <span class="hero-tag">Spring Deals</span>
+              <h2>Build smarter.</h2>
+              <p>Premium tools, rugged accessories, and pro-grade essentials for every workspace.</p>
+            </div>
+          </div>
+
+          <div class="catalog-header">
+            <h2>Top picks</h2>
+            <a href="power-tools.html">View all deals</a>
+          </div>
+
+          <div class="product-grid">
+            <!-- <article class="product-card">
+              <div class="product-image" aria-label="Cordless drill image"></div>
+              <div class="product-brand">Bosch</div>
+              <h3 class="product-title">Cordless Drill Driver Kit with 2 Batteries</h3>
+              <div class="rating-row" aria-label="4.6 out of 5 stars">
+                <span>★★★★★</span>
+                <span class="rating-text">4.6</span>
+              </div>
+              <div class="price-row">
+                <span class="price-symbol">€</span>
+                <span class="price-value">149</span>
+                <span class="price-fraction">.99</span>
+              </div>
+              <button class="add-cart-btn" type="button">Add to Cart</button>
+            </article>
+
+            <article class="product-card">
+              <div class="product-image" aria-label="Angle grinder image"></div>
+              <div class="product-brand">Makita</div>
+              <h3 class="product-title">4.5-Inch Angle Grinder with Side Handle</h3>
+              <div class="rating-row" aria-label="4.7 out of 5 stars">
+                <span>★★★★★</span>
+                <span class="rating-text">4.7</span>
+              </div>
+              <div class="price-row">
+                <span class="price-symbol">€</span>
+                <span class="price-value">119</span>
+                <span class="price-fraction">.50</span>
+              </div>
+              <button class="add-cart-btn" type="button">Add to Cart</button>
+            </article>
+
+            <article class="product-card">
+              <div class="product-image" aria-label="Socket set image"></div>
+              <div class="product-brand">DeWALT</div>
+              <h3 class="product-title">Metric Socket Set, 1/2-Inch Drive, 25-Piece</h3>
+              <div class="rating-row" aria-label="4.8 out of 5 stars">
+                <span>★★★★★</span>
+                <span class="rating-text">4.8</span>
+              </div>
+              <div class="price-row">
+                <span class="price-symbol">€</span>
+                <span class="price-value">89</span>
+                <span class="price-fraction">.00</span>
+              </div>
+              <button class="add-cart-btn" type="button">Add to Cart</button>
+            </article>
+
+            <article class="product-card">
+              <div class="product-image" aria-label="Circular saw image"></div>
+              <div class="product-brand">StarTrade Pro</div>
+              <h3 class="product-title">7-1/4-Inch Circular Saw with Laser Guide</h3>
+              <div class="rating-row" aria-label="4.5 out of 5 stars">
+                <span>★★★★★</span>
+                <span class="rating-text">4.5</span>
+              </div>
+              <div class="price-row">
+                <span class="price-symbol">€</span>
+                <span class="price-value">169</span>
+                <span class="price-fraction">.75</span>
+              </div>
+              <button class="add-cart-btn" type="button">Add to Cart</button>
+            </article>
+
+            <article class="product-card">
+              <div class="product-image" aria-label="Impact wrench image"></div>
+              <div class="product-brand">Bosch</div>
+              <h3 class="product-title">High-Torque Impact Wrench, Brushless Motor</h3>
+              <div class="rating-row" aria-label="4.9 out of 5 stars">
+                <span>★★★★★</span>
+                <span class="rating-text">4.9</span>
+              </div>
+              <div class="price-row">
+                <span class="price-symbol">€</span>
+                <span class="price-value">234</span>
+                <span class="price-fraction">.95</span>
+              </div>
+              <button class="add-cart-btn" type="button">Add to Cart</button>
+            </article>
+
+            <article class="product-card">
+              <div class="product-image" aria-label="Work gloves image"></div>
+              <div class="product-brand">GripMax</div>
+              <h3 class="product-title">Heavy-Duty Work Gloves, Flexible Grip Finish</h3>
+              <div class="rating-row" aria-label="4.7 out of 5 stars">
+                <span>★★★★★</span>
+                <span class="rating-text">4.7</span>
+              </div>
+              <div class="price-row">
+                <span class="price-symbol">€</span>
+                <span class="price-value">32</span>
+                <span class="price-fraction">.40</span>
+              </div>
+              <button class="add-cart-btn" type="button">Add to Cart</button>
+            </article>
+
+            <article class="product-card">
+              <div class="product-image" aria-label="Saw blade image"></div>
+              <div class="product-brand">Makita</div>
+              <h3 class="product-title">Multi-Material Saw Blade Set, 10-Piece</h3>
+              <div class="rating-row" aria-label="4.6 out of 5 stars">
+                <span>★★★★★</span>
+                <span class="rating-text">4.6</span>
+              </div>
+              <div class="price-row">
+                <span class="price-symbol">€</span>
+                <span class="price-value">58</span>
+                <span class="price-fraction">.80</span>
+              </div>
+              <button class="add-cart-btn" type="button">Add to Cart</button>
+            </article>
+
+            <article class="product-card">
+              <div class="product-image" aria-label="Safety helmet image"></div>
+              <div class="product-brand">Protec</div>
+              <h3 class="product-title">Construction Hard Hat with Replacement Strap</h3>
+              <div class="rating-row" aria-label="4.4 out of 5 stars">
+                <span>★★★★★</span>
+                <span class="rating-text">4.4</span>
+              </div>
+              <div class="price-row">
+                <span class="price-symbol">€</span>
+                <span class="price-value">24</span>
+                <span class="price-fraction">.15</span>
+              </div>
+              <button class="add-cart-btn" type="button">Add to Cart</button>
+            </article> -->
+
+            <article class="product-card product-card--blank">
+              <div class="product-image product-image--showcase"><img src="photos/WhatsApp Image 2026-11-24 at 12.51.50(0).png" alt="Electric feed chopper" /></div>
+              <div class="product-brand">STAR TRADE</div>
+              <h3 class="product-title">Electric Feed Chopper</h3>
+              <div class="rating-row"><span>★★★★★</span><span class="rating-text">4.8</span></div>
+              <div class="price-row"><span class="price-symbol">€</span><span class="price-value">4</span><span class="price-fraction">.00</span></div>
+              <button class="add-cart-btn" type="button">Add to Cart</button>
+            </article>
+
+            <article class="product-card product-card--blank">
+              <div class="product-image product-image--showcase"><img src="photos/WhatsApp Image 2026-11-24 at 12.51.50.png" alt="Electric water pump" /></div>
+              <div class="product-brand">STAR TRADE</div>
+              <h3 class="product-title">Electric Water Pump</h3>
+              <div class="rating-row"><span>★★★★★</span><span class="rating-text">4.8</span></div>
+              <div class="price-row"><span class="price-symbol">€</span><span class="price-value">4</span><span class="price-fraction">.00</span></div>
+              <button class="add-cart-btn" type="button">Add to Cart</button>
+            </article>
+
+            <article class="product-card product-card--blank">
+              <div class="product-image product-image--showcase"><img src="photos/WhatsApp Image 2026-11-24 at 12.51.53.png" alt="Cordless rotary hammer kit" /></div>
+              <div class="product-brand">STAR TRADE</div>
+              <h3 class="product-title">Cordless Rotary Hammer Kit</h3>
+              <div class="rating-row"><span>★★★★★</span><span class="rating-text">4.8</span></div>
+              <div class="price-row"><span class="price-symbol">€</span><span class="price-value">95</span><span class="price-fraction">.00</span></div>
+              <button class="add-cart-btn" type="button">Add to Cart</button>
+            </article>
+
+            <article class="product-card product-card--blank">
+              <div class="product-image product-image--showcase"><img src="photos/WhatsApp Image 2026-11-24 at 12.51.58.png" alt="Cordless mini chainsaw" /></div>
+              <div class="product-brand">STAR TRADE</div>
+              <h3 class="product-title">Cordless Mini Chainsaw</h3>
+              <div class="rating-row"><span>★★★★★</span><span class="rating-text">4.8</span></div>
+              <div class="price-row"><span class="price-symbol">€</span><span class="price-value">4</span><span class="price-fraction">.00</span></div>
+              <button class="add-cart-btn" type="button">Add to Cart</button>
+            </article>
+
+            <article class="product-card product-card--blank">
+              <div class="product-image product-image--showcase"><img src="photos/WhatsApp Image 2026-11-24 at 12.51.59.png" alt="Cordless chainsaw and pruning shear kit" /></div>
+              <div class="product-brand">STAR TRADE</div>
+              <h3 class="product-title">Chainsaw and Pruning Shear Kit</h3>
+              <div class="rating-row"><span>★★★★★</span><span class="rating-text">4.8</span></div>
+              <div class="price-row"><span class="price-symbol">€</span><span class="price-value">4</span><span class="price-fraction">.00</span></div>
+              <button class="add-cart-btn" type="button">Add to Cart</button>
+            </article>
+
+            <article class="product-card product-card--blank">
+              <div class="product-image product-image--showcase"><img src="photos/WhatsApp Image 2026-11-24 at 12.51.501.png" alt="Cordless handheld vacuum cleaner" /></div>
+              <div class="product-brand">STAR TRADE</div>
+              <h3 class="product-title">Cordless Handheld Vacuum Cleaner</h3>
+              <div class="rating-row"><span>★★★★★</span><span class="rating-text">4.8</span></div>
+              <div class="price-row"><span class="price-symbol">€</span><span class="price-value">4</span><span class="price-fraction">.00</span></div>
+              <button class="add-cart-btn" type="button">Add to Cart</button>
+            </article>
+
+            <article class="product-card product-card--blank">
+              <div class="product-image product-image--showcase"><img src="photos/WhatsApp Image 2026-11-24 at 12.51.512.png" alt="Solar LED street light" /></div>
+              <div class="product-brand">STAR TRADE</div>
+              <h3 class="product-title">Solar LED Street Light</h3>
+              <div class="rating-row"><span>★★★★★</span><span class="rating-text">4.8</span></div>
+              <div class="price-row"><span class="price-symbol">€</span><span class="price-value">4</span><span class="price-fraction">.00</span></div>
+              <button class="add-cart-btn" type="button">Add to Cart</button>
+            </article>
+
+            <article class="product-card product-card--blank">
+              <div class="product-image product-image--showcase"><img src="photos/WhatsApp Image 2026-11-24 at 12.51.513.png" alt="Electric angle grinder" /></div>
+              <div class="product-brand">STAR TRADE</div>
+              <h3 class="product-title">Electric Angle Grinder</h3>
+              <div class="rating-row"><span>★★★★★</span><span class="rating-text">4.8</span></div>
+              <div class="price-row"><span class="price-symbol">€</span><span class="price-value">4</span><span class="price-fraction">.00</span></div>
+              <button class="add-cart-btn" type="button">Add to Cart</button>
+            </article>
+
+            <article class="product-card product-card--blank">
+              <div class="product-image product-image--showcase"><img src="photos/WhatsApp Image 2026-09-22 at 10.11.35 (5).png" alt="Electric polishing machine with polishing pads" /></div>
+              <div class="product-brand">STAR TRADE</div>
+              <h3 class="product-title">Electric Polisher with Pads</h3>
+              <div class="rating-row"><span>★★★★★</span><span class="rating-text">4.8</span></div>
+              <div class="price-row"><span class="price-symbol">€</span><span class="price-value">4</span><span class="price-fraction">.00</span></div>
+              <button class="add-cart-btn" type="button">Add to Cart</button>
+            </article>
+
+            <article class="product-card product-card--blank">
+              <div class="product-image product-image--showcase"><img src="photos/WhatsApp Image 2026-11-24 at 12.51.515.png" alt="Cordless hammer drill kit with accessories" /></div>
+              <div class="product-brand">BOSHLUN</div>
+              <h3 class="product-title">Cordless Hammer Drill Kit</h3>
+              <div class="rating-row"><span>★★★★★</span><span class="rating-text">4.8</span></div>
+              <div class="price-row"><span class="price-symbol">€</span><span class="price-value">60</span><span class="price-fraction">.00</span></div>
+              <button class="add-cart-btn" type="button">Add to Cart</button>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <a class="whatsapp-float" href="#" aria-label="WhatsApp contact">💬</a>
+    <script src="auth-ui.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
